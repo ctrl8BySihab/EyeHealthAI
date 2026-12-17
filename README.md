@@ -153,8 +153,8 @@ Demo login: **Operator ID** `RTK`, **Passkey** `hyperparameters123`. You can ove
 
 | Contributor | Contribution |
 | :--- | :--- |
-| **Soleman Hossain** | InceptionV3, ViT, Swin Transformer, **Hybrid 3D-CNN + ViT (novelty)**, XAI integration |
-| **Sihab Mahmud** | ResNet18 |
+| **Soleman Hossain** | InceptionV3, ViT, **Hybrid 3D-CNN + ViT (novelty)**, XAI integration |
+| **Sihab Mahmud** | ResNet18, Swin Transformer, **Hybrid 3D-CNN + ViT (novelty)** |
 | **S. T. A. Mahmud Tonmoy** | EfficientNet-B0 |
 | **M Shamimul Haque Mondal Shimul** | VGG16 |
 
