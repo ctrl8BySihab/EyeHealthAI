@@ -1,0 +1,12 @@
+torch>=2.0
+torchvision>=0.15
+numpy
+pillow
+scikit-learn
+matplotlib
+seaborn
+tqdm
+grad-cam  # provides pytorch_grad_cam (EigenCAM)
+# Desktop app (app.py) uses the pre-1.0 Flet API (FilePickerResultEvent, ft.app)
+flet>=0.25,<0.29
+jupyter
